@@ -1,0 +1,9 @@
+.wave {
+  line-height: 0;
+  overflow: hidden;
+}
+
+.wave svg {
+  display: block;
+  width: 100%;
+}

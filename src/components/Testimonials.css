@@ -1,0 +1,133 @@
+.testimonials {
+  background: var(--cream);
+  padding: 130px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* giant decorative quote mark */
+.testimonials::before {
+  content: '\201C';
+  font-family: 'Playfair Display', serif;
+  font-size: 500px;
+  font-weight: 300;
+  color: rgba(160, 120, 80, 0.06);
+  position: absolute;
+  top: -80px; left: 20px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.testi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 56px;
+  position: relative;
+  z-index: 1;
+}
+
+.testi-heading {
+  color: var(--bg-deep);
+}
+
+.testi-heading em {
+  background: linear-gradient(135deg, #A07845, #C8957A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.rating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.rating-text {
+  font-size: 11px;
+  font-weight: 300;
+  color: rgba(30, 20, 10, 0.5);
+  letter-spacing: 0.05em;
+}
+
+.testi-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.testi-card {
+  border-radius: 24px;
+  padding: 36px 32px;
+  cursor: none;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.testi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,.1);
+}
+
+.variant-dark {
+  background: linear-gradient(150deg, #2C3828, #1E261E, #131A13);
+}
+.variant-dark .testi-quote  { color: rgba(247,242,236,.7); }
+.variant-dark .testi-author { color: var(--gold-lt); }
+.variant-dark .testi-context { color: rgba(247,242,236,.35); }
+
+.variant-light { background: #fff; }
+.variant-cream  { background: var(--ivory); }
+
+.testi-glow {
+  position: absolute;
+  top: -30px; right: -30px;
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  filter: blur(40px);
+  background: rgba(201, 169, 110, 0.08);
+}
+
+.testi-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.65;
+  color: #2D2D2B;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.testi-author {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #A07845;
+  margin-bottom: 4px;
+}
+
+.testi-context {
+  font-size: 10px;
+  font-weight: 300;
+  color: rgba(30, 20, 10, 0.4);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 900px) {
+  .testi-header { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .testi-grid   { grid-template-columns: 1fr; }
+  .rating       { align-items: flex-start; }
+}

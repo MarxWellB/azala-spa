@@ -1,0 +1,25 @@
+/* ── color palette ── */
+:root {
+  --bg:         #0A0810;
+  --bg-deep:    #0E0C12;
+  --bg-surface: #13101A;
+  --bg-card:    #181B22;
+  --mid:        #252830;
+
+  --gold:       #C9A96E;
+  --gold-lt:    #E2C898;
+  --rose:       #C8957A;
+  --rose-lt:    #DEB49A;
+
+  --ivory:      #F7F2EC;
+  --cream:      #EDE5D8;
+  --blush:      #F0D9CC;
+
+  --glass:      rgba(255, 255, 255, 0.04);
+  --glass-b:    rgba(255, 255, 255, 0.08);
+  --border:     rgba(201, 169, 110, 0.18);
+
+  --glow-gold:  rgba(201, 169, 110, 0.15);
+  --glow-rose:  rgba(200, 149, 122, 0.12);
+  --glow-soft:  rgba(160, 120, 200, 0.06);
+}
